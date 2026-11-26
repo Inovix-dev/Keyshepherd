@@ -10,7 +10,7 @@
 
 Real-time **Wijesekara** & **Isiwara** typing, automatic ligature repair, Voice Typing, OCR Snipping, smart `[keyword]` shortcuts, and **ShepGlyphs** Adobe integration — built by **[Inovix](https://inovix.dev)**.
 
-[![Latest Release](https://img.shields.io/github/v/release/eyetoeyelk-sketch/Keyshepherd-Releases?label=Latest%20Release&color=0068fe&style=for-the-badge)](https://github.com/eyetoeyelk-sketch/Keyshepherd-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Inovix-dev/Keyshepherd-Releases?label=Latest%20Release&color=0068fe&style=for-the-badge)](https://github.com/Inovix-dev/Keyshepherd-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-1f2937?style=for-the-badge)](#download--installation)
 [![Website](https://img.shields.io/badge/Website-keyshepherd.inovix.dev-0ea5e9?style=for-the-badge)](https://keyshepherd.inovix.dev/)
 
@@ -54,12 +54,12 @@ Most Sinhala typing tools rely on clunky copy-paste workarounds or break ASCII l
 
 ## Download & Installation
 
-Get the latest installer from the [Releases](https://github.com/eyetoeyelk-sketch/Keyshepherd-Releases/releases/latest) page or [keyshepherd.inovix.dev/download](https://keyshepherd.inovix.dev/download):
+Get the latest installer from the [Releases](https://github.com/Inovix-dev/Keyshepherd-Releases/releases/latest) page or [keyshepherd.inovix.dev/download](https://keyshepherd.inovix.dev/download):
 
 | Platform | Download | Notes |
 | :--- | :--- | :--- |
-| **Windows (64-bit)** | [**Keyshepherd-Setup-Windows.exe**](https://github.com/eyetoeyelk-sketch/Keyshepherd-Releases/releases/latest/download/Keyshepherd-Setup-Windows.exe) | Windows 10 / 11 |
-| **macOS (Universal)** | [**Keyshepherd-Setup-Mac.zip**](https://github.com/eyetoeyelk-sketch/Keyshepherd-Releases/releases/latest/download/Keyshepherd-Setup-Mac.zip) | macOS 12 Monterey+ (Apple Silicon & Intel) |
+| **Windows (64-bit)** | [**Keyshepherd-Setup-Windows.exe**](https://github.com/Inovix-dev/Keyshepherd-Releases/releases/latest/download/Keyshepherd-Setup-Windows.exe) | Windows 10 / 11 |
+| **macOS (Universal)** | [**Keyshepherd-Setup-Mac.zip**](https://github.com/Inovix-dev/Keyshepherd-Releases/releases/latest/download/Keyshepherd-Setup-Mac.zip) | macOS 12 Monterey+ (Apple Silicon & Intel) |
 
 ### Windows Setup
 1. Run `Keyshepherd-Setup-Windows.exe`.
